@@ -25,6 +25,7 @@ declare(strict_types=1);
 return [
     // new user:
     'administration_currency'     => 'Primary currency',
+    'administration_country'      => 'National-bank country',
     'bank_name'                   => 'Bank name',
     'bank_balance'                => 'Balance',
     'current_balance'             => 'Current balance',
@@ -68,6 +69,7 @@ return [
     'valid_url_protocols'         => 'Valid URL protocols',
     'allow_webhooks'              => 'Allow webhooks',
     'enable_external_rates'       => 'Enable external exchange rates',
+    'exchange_rate_source'        => 'Exchange rate source',
     'enable_external_map'         => 'Enable external map',
     'use_running_balance'         => 'Calculate running balances',
     'enable_exchange_rates'       => 'Enable exchange rates',
